@@ -23,8 +23,8 @@ Rust port of [jeffersongoncalves/laravel-scanner-guard-haproxy](https://github.c
 
 ```toml
 [dependencies]
-laravel-rust-scanner-guard = "0.2"
-laravel-rust-scanner-guard-haproxy = "0.2"
+jeffersongoncalves-laravel-rust-scanner-guard = "0.2"
+jeffersongoncalves-laravel-rust-scanner-guard-haproxy = "0.2"
 ```
 
 ```rust
